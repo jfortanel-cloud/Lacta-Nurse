@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Librillo Interactivo - Lacta Nurse Colombia</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            color: #333333;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .page {
+            background: #ffffff;
+            width: 100%;
+            max-width: 600px;
+            min-height: 840px;
+            margin-bottom: 30px;
+            padding: 40px;
+            box-sizing: border-box;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            border: 2px solid #e2ece9;
+            page-break-after: always;
+        }
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #bce2d6;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2c7a6b;
+            letter-spacing: 1px;
+        }
+        .subtitle-logo {
+            font-size: 12px;
+            color: #70a196;
+            text-transform: uppercase;
+        }
+        h1 {
+            color: #2c7a6b;
+            font-size: 26px;
+            text-align: center;
+            margin-top: 40px;
+        }
+        h2 {
+            color: #3d8c7e;
+            font-size: 20px;
+            margin-top: 0;
+        }
+        p {
+            line-height: 1.6;
+            font-size: 15px;
+            color: #555555;
+        }
+        .interactive-box {
+            background-color: #f0f7f5;
+            border-left: 4px solid #42a391;
+            padding: 20px;
+            border-radius: 4px;
+            margin: 20px 0;
+        }
+        input[type="text"] {
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+            border: 1px solid #ccdcd7;
+            border-radius: 6px;
+            box-sizing: border-box;
+            background-color: #ffffff;
+        }
+        .checkbox-group {
+            margin: 15px 0;
+        }
+        .checkbox-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 12px;
+            font-size: 15px;
+        }
+        input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            margin-right: 12px;
+            accent-color: #2c7a6b;
+            cursor: pointer;
+        }
+        .btn {
+            display: block;
+            background-color: #2c7a6b;
+            color: #ffffff;
+            text-align: center;
+            padding: 12px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 10px 0;
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            opacity: 0.9;
+        }
+        .btn-spotify { background-color: #1DB954; color: white; }
+        .btn-instagram { background-color: #E1306C; color: white; }
+        .btn-facebook { background-color: #1877F2; color: white; }
+        .btn-tiktok { background-color: #000000; color: white; }
+        .footer-page {
+            text-align: center;
+            font-size: 12px;
+            color: #999999;
+            border-top: 1px solid #e2ece9;
+            padding-top: 15px;
+            margin-top: 20px;
+        }
+        .badge {
+            background: #e2f3ee;
+            color: #2c7a6b;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+        @media print {
+            body { background-color: #ffffff; padding: 0; }
+            .page { box-shadow: none; margin-bottom: 0; border: none; width: 100%; max-width: 100%; min-height: 100vh; }
+            .btn { text-decoration: underline !important; font-weight: bold; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- PÁGINA 1: PORTADA -->
+    <div class="page">
+        <div class="header">
+            <div class="logo">Lacta Nurse</div>
+            <div class="subtitle-logo">Colombia</div>
+        </div>
+        <div style="text-align: center; margin: auto 0;">
+            <span class="badge">Acompañamiento Profesional</span>
+            <h1>Mi Guía de Lactancia Humana y Exitosa</h1>
+            <p style="font-size: 16px; color: #666;">Un espacio interactivo diseñado por profesionales de enfermería para guiarte en tu maternidad con base en la ciencia y el amor.</p>
+        </div>
+        <div class="interactive-box">
+            <label style="font-weight: bold; color: #2c7a6b;">📝 Este librillo pertenece a:</label>
+            <input type="text" placeholder="Escribe tu nombre completo aquí...">
+            
+            <label style="font-weight: bold; color: #2c7a6b; margin-top: 15px; display: block;">👶 Nombre de mi bebé:</label>
+            <input type="text" placeholder="Escribe el nombre de tu bebé...">
+        </div>
+        <div class="footer-page">Lacta Nurse Colombia © 2026 • Cuidado Materno-Infantil</div>
+    </div>
+
+    <!-- PÁGINA 2: EDUCACIÓN Y ABC -->
+    <div class="page">
+        <div class="header">
+            <div class="logo">Lacta Nurse</div>
+            <div class="subtitle-logo">Educación Interactiva</div>
+        </div>
+        <div>
+            <h2>El ABC de la Lactancia Materna</h2>
+            <p><strong>El Calostro:</strong> Conocido como "oro líquido", es la primera leche de los primeros días. Es densa, altamente nutritiva y la primera vacuna inmunológica para tu recién nacido.</p>
+            <p><strong>Lactancia a Libre Demanda:</strong> No existen horarios rígidos ni minutos contados. Tu bebé sabe cuándo necesita alimentarse, hidratarse o simplemente recibir consuelo en tu pecho.</p>
+            
+            <div class="interactive-box" style="background-color: #f7f9f8;">
+                <span class="badge">🔍 Tu Checklist de Agarre Seguro</span>
+                <p style="font-size: 13px; margin-bottom: 15px; color: #666;">Evalúa tu toma en tiempo real marcando los siguientes puntos:</p>
+                <div class="checkbox-group">
+                    <label class="checkbox-item"><input type="checkbox"> ¿La boca de mi bebé está bien abierta (como un tiburón)?</label>
+                    <label class="checkbox-item"><input type="checkbox"> ¿Sus labios están evertidos (hacia afuera)?</label>
+                    <label class="checkbox-item"><input type="checkbox"> ¿Su mentón está completamente pegado a mi pecho?</label>
+                    <label class="checkbox-item"><input type="checkbox"> ¿Siento la succión pero NO experimento dolor?</label>
+                </div>
+            </div>
+        </div>
+        <div class="footer-page">Página 2 • Confía en tu cuerpo, estás haciendo un gran trabajo</div>
+    </div>
+
+    <!-- PÁGINA 3: PLAN PREMIUM -->
+    <div class="page">
+        <div class="header">
+            <div class="logo">Lacta Nurse</div>
+            <div class="subtitle-logo">Nuestros Planes</div>
+        </div>
+        <div>
+            <div style="text-align: center;">
+                <span class="badge" style="background: #ffd700; color: #7a6500;">👑 SERVICIO EXCLUSIVO</span>
+                <h2 style="margin-top: 5px;">Plan Premium: Acompañamiento Gold</h2>
+            </div>
+            <p>El máximo nivel de cuidado materno-infantil en Colombia. Diseñado para mamitas que buscan un respaldo profesional absoluto, presencial y virtual:</p>
+            
+            <div style="margin-top: 15px; font-size: 14px;">
+                <p>🏠 <strong>Acompañamiento en Casa:</strong> Incluye 3 visitas domiciliarias completas para evaluar agarre, corregir posturas y valorar clínicamente a mamá y bebé.</p>
+                <p>💬 <strong>Línea VIP 24/7:</strong> Chat prioritario directo con enfermeras especialistas y 2 videoconsultas de respaldo para urgencias.</p>
+                <p>💻 <strong>Plataforma Completa:</strong> Acceso ilimitado a todos nuestros cursos virtuales, guías de banco de leche y material didáctico.</p>
+                <p>🎁 <strong>Kit Lacta Nurse:</strong> Herramientas profesionales (almohadillas de gel, recolector y bolsas) directo a tu hogar.</p>
+            </div>
+
+            <div class="interactive-box" style="background-color: #fff9e6; border-left: 4px solid #ffd700;">
+                <label style="font-weight: bold; color: #7a6500;">✍️ Mi Plan de Parto y Lactancia:</label>
+                <p style="font-size: 12px; margin: 5px 0; color: #666;">Escribe los aspectos clave que deseas priorizar con tu enfermera:</p>
+                <input type="text" placeholder="¿Deseas iniciar lactancia en la primera hora de vida?...">
+                <input type="text" placeholder="¿Quién será tu red de apoyo principal en casa?...">
+            </div>
+        </div>
+        <div class="footer-page">Página 3 • Tu tranquilidad y la salud de tu bebé no tienen precio</div>
+    </div>
+
+    <!-- PÁGINA 4: COMUNIDAD Y LINKS REALES -->
+    <div class="page">
+        <div class="header">
+            <div class="logo">Lacta Nurse</div>
+            <div class="subtitle-logo">Comunidad Digital</div>
+        </div>
+        <div style="text-align: center;">
+            <h2>¡Únete a nuestra comunidad!</h2>
+            <p>Encuentra tips diarios, recomendaciones profesionales y contenido interactivo. ¡Haz clic directamente en los botones de abajo para ir a nuestras redes oficiales!</p>
+            
+            <div style="margin: 25px 0;">
+                <a href="https://open.spotify.com/user/s9sg29uprjvdoi9u5ojwmt3ne?si=4h_NP5wWTQemuDfmaQbRnA" target="_blank" class="btn btn-spotify">🔊 Escuchar nuestro canal en Spotify</a>
+                <a href="https://www.instagram.com/lacta_nurse3?igsh=MXFlcWkzaWJodzQ5bA==" target="_blank" class="btn btn-instagram">📸 Síguenos en Instagram</a>
+                <a href="https://www.facebook.com/share/1L7RMNRBVz/" target="_blank" class="btn btn-facebook">🔵 Comunidad en Facebook</a>
+                <a href="https://www.tiktok.com/@lacta.nurse?_r=1&_t=ZS-96fbqn3H53h" target="_blank" class="btn btn-tiktok">🖤 Tips rápidos en TikTok</a>
+            </div>
+
+            <p style="font-style: italic; color: #70a196; margin-top: 30px;">"La lactancia es el vínculo de amor más puro, y nosotras estamos aquí para protegerlo contigo."</p>
+        </div>
+        <div class="footer-page">Lacta Nurse Colombia • Red de Apoyo Profesional</div>
+    </div>
+
+</body>
+</html>
